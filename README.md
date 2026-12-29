@@ -1,7 +1,7 @@
 # **<div align="center">Hi there, I'm Javor Emir 👋</div>**  
   
 
-I'm a Computer Science student and a Fullstack Web Developer currently working for Group Renault for the industrial direction in France. At Renault, I contribute to projects on a worldwide scale for all the brands in the group, including Renault, Dacia, and Alpine. My role encompasses project management, gathering customer specifications, coding, deployment and ensuring successful deliverables.  
+I'm a Fullstack Web Developer currently working for Group Renault for the industrial informatic direction in France. At Renault, I contribute to projects on a worldwide scale for all the brands in the group, including Renault, Dacia, and Alpine. My role encompasses project management, gathering customer specifications, coding, deployment and ensuring successful deliverables.  
 
 
 
